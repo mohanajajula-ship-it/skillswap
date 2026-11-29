@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap – Learn, Teach & Grow Together</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ================= DEMO NOTICE BANNER ================= -->
+  <div class="demo-banner">
+    <span>✨ <strong>Interactive Frontend Prototype:</strong> Profiles, matches, favorites, requests, and ratings persist locally in your browser via <code>localStorage</code>. Real-time chat & multi-user auth are marked as <em>Demo-Only (Backend Required)</em>.</span>
+  </div>
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" data-nav="home">
+        <span class="logo-text">SkillSwap</span>
+        <span class="logo-icon">🔄</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#categories" class="nav-link" data-nav="categories">Categories</a>
+        <a href="#partners" class="nav-link" data-nav="partners">Find Partners</a>
+        <a href="#dashboard" class="nav-link" data-nav="dashboard">Dashboard</a>
+        <a href="#about" class="nav-link" data-nav="about">About & Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Notifications Bell -->
+        <div class="notification-wrapper">
+          <button class="icon-btn" id="notifToggleBtn" aria-label="Notifications" title="Notifications">
+            🔔
+            <span class="badge-count" id="notifCount">2</span>
+          </button>
+          <div class="notif-dropdown hidden" id="notifDropdown">
+            <div class="notif-header">
+              <h4>Notifications</h4>
+              <button class="text-btn" id="clearNotifsBtn">Mark all read</button>
+            </div>
+            <ul class="notif-list" id="notifList"></ul>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-sm" id="navCreateProfileBtn">Create Profile</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO / HOMEPAGE SECTION ================= -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">🎓 Peer-to-Peer Student Skill Exchange</div>
+          <h1 class="hero-title">Exchange Skills. <span class="gradient-text">Build Your Future.</span></h1>
+          <p class="hero-tagline">“Your Skill Is Someone's Opportunity.”</p>
+          <p class
